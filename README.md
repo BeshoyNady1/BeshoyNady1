@@ -13,7 +13,8 @@
   </p>
 
   <!-- Direct Executive Links -->
-    <a href="https://linkedin.com/in/beshoy-nady-adly">
+      <p>
+<a href="https://linkedin.com/in/beshoy-nady-adly">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:beshoy.nady123@hotmail.com">
