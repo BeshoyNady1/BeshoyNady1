@@ -13,10 +13,6 @@
   </p>
 
   <!-- Direct Executive Links -->
-  <p>
-    <a href="https://beshoynady1.github.io/profile/">
-      <img src="https://img.shields.io/badge/🌐_Executive_Portfolio-D4AF37?style=for-the-badge&logoColor=090D16" alt="Portfolio" />
-    </a>
     <a href="https://linkedin.com/in/beshoy-nady-adly">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
